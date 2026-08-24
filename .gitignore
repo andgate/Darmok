@@ -1,0 +1,10 @@
+# Compiler and build output (names provisional)
+/build/
+/dist/
+/target/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
